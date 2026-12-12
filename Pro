@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Para você</title>
+<meta name="claude:search" content="Site de presente romântico no estilo das páginas de produto da Apple. Cinco vídeos pessoais em seções de tela cheia, com títulos grandes, fundo preto e cinza claro alternados e reprodução automática ao rolar a página. Parecido com uma página de lançamento da Apple.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#000;--bg2:#f5f5f7;--ink:#f5f5f7;--ink2:#1d1d1f;--mute:#86868b;--blue:#2997ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg2:#161617;--ink2:#f5f5f7}}
+:root[data-theme="dark"]{--bg2:#161617;--ink2:#f5f5f7}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:rgba(0,0,0,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;height:48px;display:flex;align-items:center;justify-content:center;gap:28px;background:rgba(0,0,0,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);font-size:12px;color:#d2d2d7}
+nav b{color:#f5f5f7;font-weight:600;font-size:14px}
+nav a{color:inherit;text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;color:#fff}
+@media(max-width:600px){nav{gap:16px}.hide-m{display:none}}
+.hero{min-height:calc(100svh - 48px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 22px 80px}
+.eyebrow{font-size:21px;font-weight:600;color:#f5f5f7;margin:0 0 10px}
+h1,h2{margin:0;font-weight:700;letter-spacing:-.045em;line-height:1.04}
+h1{font-size:clamp(46px,10.5vw,112px);background:linear-gradient(92deg,#ff9f6b 0%,#ff5e8a 38%,#b86bff 70%,#4da3ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em;animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}
+.sub{font-size:clamp(19px,2.6vw,28px);color:var(--mute);margin:22px auto 0;max-width:20em;line-height:1.25;letter-spacing:-.01em;animation:rise 1.4s .25s cubic-bezier(.2,.7,.2,1) both}
+.cta{margin-top:34px;display:inline-block;background:var(--blue);color:#fff;border:0;font:inherit;font-size:17px;padding:12px 24px;border-radius:980px;cursor:pointer;animation:rise 1.4s .45s cubic-bezier(.2,.7,.2,1) both}
+.cta:hover{background:#0a84ff}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.sec{padding:110px 22px 120px;text-align:center;background:var(--bg);color:var(--ink)}
+.sec.light{background:var(--bg2);color:var(--ink2)}
+.sec h2{font-size:clamp(38px,7vw,80px)}
+.sec p{font-size:clamp(19px,2.4vw,28px);color:var(--mute);margin:18px auto 0;max-width:22em;line-height:1.25;letter-spacing:-.01em}
+.frame{position:relative;margin:56px auto 0;border-radius:36px;overflow:hidden;background:#111;box-shadow:0 30px 80px rgba(0,0,0,.35);transform-origin:center top;will-change:transform}
+.frame.p{width:min(82vw,390px);aspect-ratio:9/16}
+.frame.l{width:min(94vw,1000px);aspect-ratio:16/9;border-radius:28px}
+.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.snd{position:absolute;right:14px;bottom:14px;z-index:2;display:flex;align-items:center;gap:6px;border:0;color:#fff;font:inherit;font-size:13px;padding:9px 14px;border-radius:980px;background:rgba(40,40,42,.6);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);cursor:pointer}
+.snd svg{width:16px;height:16px;fill:currentColor}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.end{padding:140px 22px 120px;text-align:center;background:var(--bg)}
+.end h2{font-size:clamp(52px,12vw,140px);background:linear-gradient(92deg,#ff9f6b,#ff5e8a 45%,#b86bff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+footer{background:var(--bg);color:var(--mute);font-size:12px;text-align:center;padding:24px 22px 40px;border-top:1px solid #1d1d1f}
+body.lock{overflow:hidden}
+.gate{position:fixed;inset:0;z-index:50;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity 1.2s ease,visibility 1.2s}
+.gate.off{opacity:0;visibility:hidden}
+.gate h2{font-size:clamp(36px,8vw,72px);margin:0 0 14px;color:#f5f5f7}
+.gate p{color:var(--mute);font-size:19px;margin:0 0 6px}
+.mus{position:fixed;left:0;bottom:0;z-index:12;padding:0 0 calc(14px + env(safe-area-inset-bottom,0px)) 14px;pointer-events:none}
+.mus button{pointer-events:auto;display:flex;align-items:center;gap:6px;border:0;color:#fff;font:inherit;font-size:13px;padding:9px 14px;border-radius:980px;background:rgba(40,40,42,.65);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);cursor:pointer}
+.mus svg{width:16px;height:16px;fill:currentColor}
+.bento{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:980px;margin:56px auto 0;text-align:left}
+.card{background:#1d1d1f;border-radius:28px;padding:36px 32px 44px;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end}
+.card h3{margin:0;font-size:clamp(30px,4.4vw,48px);letter-spacing:-.04em;line-height:1.05;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.card span{margin-top:10px;font-size:19px;color:var(--mute);line-height:1.3}
+@media(max-width:640px){.bento{grid-template-columns:1fr}.card{min-height:200px}}
+.rs{font-size:clamp(30px,5.5vw,64px);font-weight:700;letter-spacing:-.04em;line-height:1.1;max-width:15em;margin:56px auto 36px;min-height:3.3em;display:flex;align-items:center;justify-content:center;transition:opacity .25s}
+.specs{max-width:720px;margin:56px auto 0;text-align:left}
+.specs div{display:flex;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid #3a3a3c}
+.specs dt{color:var(--mute);font-size:17px}
+.specs dd{margin:0;font-size:clamp(18px,2.4vw,24px);font-weight:600;letter-spacing:-.02em;text-align:right}
+.letter{max-width:760px;margin:0 auto;text-align:left;font-size:clamp(26px,4vw,44px);font-weight:700;letter-spacing:-.035em;line-height:1.15}
+.letter span{color:var(--mute)}
+.row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cta.alt{background:#1d1d1f;color:#f5f5f7;text-decoration:none}
+.cta.alt:hover{background:#2c2c2e}
+input[type=range]{width:min(84vw,520px);height:36px;accent-color:#ff5e8a;cursor:pointer}
+.todo{list-style:none;padding:0;margin:48px auto 0;max-width:640px;text-align:left}
+.todo button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;border-bottom:1px solid #3a3a3c;color:var(--ink);font:inherit;font-size:clamp(22px,3.2vw,32px);font-weight:600;letter-spacing:-.03em;padding:22px 0;cursor:pointer;text-align:left}
+.todo button::after{content:"♥";flex:none;width:30px;height:30px;border-radius:50%;border:2px solid #636366;display:grid;place-items:center;font-size:15px;color:transparent;transition:.25s}
+.todo button[aria-pressed="true"]::after{background:#ff5e8a;border-color:#ff5e8a;color:#fff}
+.fh{position:fixed;bottom:0;z-index:20;color:#ff5e8a;pointer-events:none;opacity:0;animation:fl 3s ease-out forwards}
+@keyframes fl{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-85vh);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.frame{transform:none!important}}
+</style>
+</head>
+<body class="lock">
+<div class="gate" id="gate"><h2>Tenho uma coisa<br>pra você.</h2><p>Toque para abrir, com som.</p><button class="cta" id="open" type="button">Abrir</button></div>
+<div class="mus" id="mus"><button type="button" id="musb"></button></div>
+<nav><b>Para você</b><a href="#" data-go="m1" class="hide-m">Olha só</a><a href="#" data-go="m2" class="hide-m">Seu jeito</a><a href="#" data-go="m3" class="hide-m">Tela cheia</a><a href="#" data-go="m4" class="hide-m">Única</a><a href="#" data-go="m5">Pra você</a></nav>
+
+<header class="hero">
+  <p class="eyebrow">Para você</p>
+  <h1>Você,<br>em cinco momentos.</h1>
+  <p class="sub">Porque você merece ser guardada em vídeo.</p>
+  <button class="cta" data-go="m1">Assistir</button>
+</header>
+
+<section class="sec light" id="m1">
+  <h2>Olha só você.</h2><p>Impossível não parar pra olhar.</p>
+  <div class="frame p"><video muted loop playsinline preload="auto" poster="media/poster1.jpg" src="media/video1.mp4"></video></div>
+</section>
+
+<section class="sec" id="m2">
+  <h2>Seu jeito.</h2><p>Cada detalhe seu é inconfundível.</p>
+  <div class="frame p"><video muted loop playsinline preload="auto" poster="media/poster2.jpg" src="media/video2.mp4"></video></div>
+</section>
+
+<section class="sec light" id="m3">
+  <h2>Em tela cheia.</h2><p>Porque você merece ocupar a tela inteira.</p>
+  <div class="frame l"><video muted loop playsinline preload="auto" poster="media/poster3.jpg" src="media/video3.mp4"></video></div>
+</section>
+
+<section class="sec" id="m4">
+  <h2>Do seu jeito.</h2><p>Natural, única e só sua.</p>
+  <div class="frame p"><video muted loop playsinline preload="auto" poster="media/poster4.jpg" src="media/video4.mp4"></video></div>
+</section>
+
+<section class="sec light" id="m5">
+  <h2>Obrigado por existir.</h2><p>Você faz tudo ficar melhor.</p>
+  <div class="frame p"><video muted loop playsinline preload="auto" poster="media/poster5.jpg" src="media/video5.mp4"></video></div>
+</section>
+
+<section class="sec" id="why"><h2>Tudo em você<br>é especial.</h2><p>Algumas das coisas que eu mais amo.</p>
+<div class="bento">
+<div class="card" style="--g:linear-gradient(92deg,#ff9f6b,#ff5e8a)"><h3>Seu sorriso.</h3><span>Ilumina qualquer dia.</span></div>
+<div class="card" style="--g:linear-gradient(92deg,#ff5e8a,#b86bff)"><h3>Sua risada.</h3><span>A melhor trilha sonora que existe.</span></div>
+<div class="card" style="--g:linear-gradient(92deg,#b86bff,#4da3ff)"><h3>Seu abraço.</h3><span>O lugar mais seguro do mundo.</span></div>
+<div class="card" style="--g:linear-gradient(92deg,#4da3ff,#5ef0c0)"><h3>Seu jeito.</h3><span>Inconfundível, de verdade.</span></div>
+</div></section>
+
+<section class="sec light" id="motivos"><h2>Motivos pra te amar.</h2><p>São tantos que eu perdi a conta.</p>
+<div class="rs" id="rs" aria-live="polite">Toque no botão abaixo.</div>
+<button class="cta" id="rb" type="button">Mostrar um motivo</button></section>
+
+<section class="sec" id="ficha"><h2>Ficha técnica.</h2><p>Tudo o que você precisa saber sobre ela.</p>
+<dl class="specs">
+<div><dt>Modelo</dt><dd>Única. Edição limitada.</dd></div>
+<div><dt>Coração</dt><dd>Enorme</dd></div>
+<div><dt>Sorriso</dt><dd>Contagiante</dd></div>
+<div><dt>Energia</dt><dd>Ilumina qualquer lugar</dd></div>
+<div><dt>Câmera</dt><dd>Linda em qualquer ângulo</dd></div>
+<div><dt>Cores</dt><dd>Todas</dd></div>
+<div><dt>Compatibilidade</dt><dd>Somente comigo</dd></div>
+</dl></section>
+
+<section class="sec light" id="amor"><h2>Quanto eu te amo?</h2><p>Arraste e descubra.</p>
+<div class="rs" id="lv" aria-live="polite">0%</div>
+<input type="range" id="lr" min="0" max="100" value="0" aria-label="Quanto eu te amo"></section>
+
+<section class="sec" id="planos"><h2>Ainda vamos fazer.</h2><p>Toque para marcar o que já combinamos.</p>
+<ul class="todo">
+<li><button type="button" aria-pressed="false">Viajar juntos</button></li>
+<li><button type="button" aria-pressed="false">Ver o pôr do sol de mãos dadas</button></li>
+<li><button type="button" aria-pressed="false">Dançar na cozinha</button></li>
+<li><button type="button" aria-pressed="false">Maratonar uma série</button></li>
+<li><button type="button" aria-pressed="false">Acordar sem pressa</button></li>
+<li><button type="button" aria-pressed="false">Fazer muitos outros vídeos assim</button></li>
+</ul></section>
+
+<section class="sec light" id="carta"><div class="letter">Eu poderia dizer tudo em mil palavras, mas escolhi cinco vídeos. <span>Porque quando eu olho pra você, não preciso de explicação. Obrigado por cada dia, por cada risada e por ser exatamente quem você é.</span></div></section>
+
+<section class="end"><h2>Te amo.</h2><p class="sub" style="animation:none">Feito com carinho, só pra você.</p><p class="sub" style="animation:none;margin:18px auto 26px;color:var(--ink)">O Jimin vai passar um recado do Renan.</p><div class="row"><button class="cta" id="hb" type="button">Toque aqui ♥</button><button class="cta alt" id="vb" type="button">Ouvir recado</button></div><p class="sub" id="msg" style="animation:none;margin-top:28px;opacity:0;transition:opacity 1s">“Rayane, meu bem, eu te amo muito. Quero passar muitos momentos com você. Queria estar juntinho com você agora.”</p></section>
+<footer>Feito com amor.</footer>
+<audio id="vo" preload="auto" src="media/voz.mp3"></audio>
+
+<script>
+(function(){
+var vids=[].slice.call(document.querySelectorAll("video"));
+var icOn='<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+var icOff='<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.6 3 2.4-2.4-1.4-1.4-2.4 2.4-2.4-2.4-1.4 1.4 2.4 2.4-2.4 2.4 1.4 1.4 2.4-2.4 2.4 2.4 1.4-1.4z"/></svg>';
+vids.forEach(function(v){
+  var b=document.createElement("button");b.className="snd";b.type="button";
+  function lab(){b.innerHTML=(v.muted?icOff+"Ativar som":icOn+"Silenciar");}
+  lab();
+  b.addEventListener("click",function(e){e.stopPropagation();
+    var on=v.muted;
+    vids.forEach(function(o){o.muted=true;if(o.btn)o.btn();});
+    v.muted=!on;v.play().catch(function(){});lab();duck();});
+  v.btn=lab;v.parentNode.appendChild(b);
+  v.addEventListener("click",function(){v.paused?v.play().catch(function(){}):v.pause();});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  var v=e.target;
+  if(e.isIntersecting){v.play().catch(function(){});}
+  else{v.pause();if(!v.muted){v.muted=true;v.btn&&v.btn();duck();}}
+});},{threshold:.55});
+vids.forEach(function(v){io.observe(v);});
+function go(id){var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"});}
+document.querySelectorAll("[data-go]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();go(a.getAttribute("data-go"));});});
+var frames=[].slice.call(document.querySelectorAll(".frame"));
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches,t=false;
+function upd(){t=false;var h=innerHeight;frames.forEach(function(f){
+  var r=f.getBoundingClientRect();
+  var k=Math.min(1,Math.max(0,(h-r.top)/(h*.75)));
+  var s=.88+.12*k;f.style.transform="scale("+s.toFixed(3)+")";});}
+if(!reduce){addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(upd);}},{passive:true});addEventListener("resize",upd);upd();}
+/* música original gerada no navegador */
+var ac,bus,master,musOn=false,timer=null,next=0,sp=0,BEAT=.46,LV=.6;
+var prog=[[48,52,55,59,64,67],[45,52,55,60,64,67],[41,48,52,57,60,64],[43,50,55,59,62,64]];
+var pat=[1,2,3,4,5,4,3,2];
+function mtof(m){return 440*Math.pow(2,(m-69)/12);}
+function setup(){
+  ac=new (window.AudioContext||window.webkitAudioContext)();
+  master=ac.createGain();master.gain.value=0;master.connect(ac.destination);
+  bus=ac.createGain();var lp=ac.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2600;
+  bus.connect(lp);lp.connect(master);
+  var cv=ac.createConvolver(),len=ac.sampleRate*3,buf=ac.createBuffer(2,len,ac.sampleRate);
+  for(var c=0;c<2;c++){var d=buf.getChannelData(c);for(var i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.5);}
+  cv.buffer=buf;var wet=ac.createGain();wet.gain.value=.5;lp.connect(cv);cv.connect(wet);wet.connect(master);
+  var dl=ac.createDelay(),fb=ac.createGain();dl.delayTime.value=.69;fb.gain.value=.3;lp.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(wet);
+}
+function note(m,t,d,g){
+  var o=ac.createOscillator(),o2=ac.createOscillator(),e=ac.createGain(),g2=ac.createGain();
+  o.type="triangle";o2.type="sine";o.frequency.value=mtof(m);o2.frequency.value=mtof(m)*2;g2.gain.value=.25;
+  o.connect(e);o2.connect(g2);g2.connect(e);
+  e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g,t+.012);e.gain.exponentialRampToValueAtTime(.0001,t+d);
+  e.connect(bus);o.start(t);o2.start(t);o.stop(t+d+.05);o2.stop(t+d+.05);
+}
+function pad(m,t,d){
+  var o=ac.createOscillator(),e=ac.createGain();o.type="sine";o.frequency.value=mtof(m);
+  e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(.05,t+d*.4);e.gain.linearRampToValueAtTime(0,t+d);
+  o.connect(e);e.connect(bus);o.start(t);o.stop(t+d+.05);
+}
+function sched(){
+  while(next<ac.currentTime+.35){
+    var bar=Math.floor(sp/8)%4,i=sp%8,ch=prog[bar];
+    if(i===0){note(ch[0]-12,next,3.4,.17);pad(ch[2],next,8*BEAT+.4);pad(ch[3],next,8*BEAT+.4);}
+    if(i===4){note(ch[5]+12,next,2.6,.05);}
+    note(ch[pat[i]],next,2.1,i%2?.07:.1);
+    next+=BEAT;sp++;
+  }
+}
+function duck(){
+  if(!ac||!musOn)return;
+  var any=vids.some(function(v){return !v.muted;});
+  master.gain.setTargetAtTime(any?.04:LV,ac.currentTime,.4);
+}
+/* Cânone em Ré (Pachelbel, domínio público), tocado por sintetizador */
+var E=.45,tp=0,AP=[0,1,2,1];
+var BASS=[38,45,47,42,43,38,43,45];
+var MEL=[78,76,74,73,71,69,71,73];
+var Q=[[78,74],[76,73],[74,71],[73,69],[71,67],[69,66],[71,67],[73,69]];
+var ARP=[[66,69,74],[64,69,73],[66,71,74],[66,69,73],[67,71,74],[66,69,74],[67,71,74],[64,69,73]];
+function sched2(){
+  while(next<ac.currentTime+.35){
+    var cy=Math.floor(tp/32)%5,c=Math.floor((tp%32)/4),k=tp%4;
+    if(k===0){
+      note(BASS[c],next,2.4,.17);note(BASS[c]+12,next,1.8,.05);
+      ARP[c].forEach(function(m){pad(m-12,next,4*E+.3);});
+    }
+    if(cy===1&&k===0){note(MEL[c],next,3,.1);}
+    else if(cy===2&&k%2===0){note(Q[c][k/2],next,1.6,.1);}
+    else if(cy===3){note(ARP[c][AP[k]],next,1.4,.07);if(k===0){note(MEL[c],next,3,.06);}}
+    else if(cy===4&&k===0){note(MEL[c],next,3,.08);}
+    next+=E;tp++;
+  }
+}
+/* Para Elisa (Beethoven, domínio público), tocada por sintetizador */
+var S=.24,tp3=0;
+var P=[[0,76,1],[1,75,1],[2,76,1],[3,71,1],[4,74,1],[5,72,1]];
+var Q=[[0,69,2],[3,60,1],[4,64,1],[5,69,1],[0,45,3],[1,52,3],[2,57,3]];
+var R1=[[0,71,2],[3,64,1],[4,68,1],[5,71,1],[0,40,3],[1,52,3],[2,56,3]];
+var R2=[[0,71,2],[3,64,1],[4,72,1],[5,71,1],[0,40,3],[1,52,3],[2,56,3]];
+var S1=[[0,72,2],[3,64,1],[4,76,1],[5,75,1]];
+var S2=[[0,71,2],[3,64,1],[4,76,1],[5,75,1],[0,40,4]];
+var T1=[[0,69,2],[3,71,1],[4,72,1],[5,74,1],[0,45,3],[1,52,3]];
+var U1=[[0,76,3],[3,67,1],[4,77,1],[5,76,1],[0,48,3],[1,55,3],[2,60,3]];
+var U2=[[0,74,3],[3,65,1],[4,76,1],[5,74,1],[0,43,3],[1,50,3],[2,55,3]];
+var U3=[[0,72,3],[3,64,1],[4,74,1],[5,72,1],[0,48,3],[1,55,3],[2,60,3]];
+var EN=[[0,69,4],[4,76,1],[5,75,1],[0,45,5]];
+var SEQ=[P,Q,R1,S1,P,Q,R2,T1,U1,U2,U3,S2,P,Q,R1,EN];
+var cE=[52,56,59],cA=[57,60,64],cC=[55,60,64],cG=[50,55,59];
+var CH=[cE,cA,cE,cE,cE,cA,cE,cA,cC,cG,cC,cE,cE,cA,cE,cA];
+function sched3(){
+  while(next<ac.currentTime+.35){
+    var bar=Math.floor(tp3/6)%16,pos=tp3%6,lp=Math.floor(tp3/96);
+    SEQ[bar].forEach(function(e){if(e[0]===pos){note(e[1],next,Math.max(1,e[2]*S*2.4),e[1]<=60?.07:.11);}});
+    if(pos===0&&lp%2===1){CH[bar].forEach(function(m){pad(m,next,6*S+.5);});}
+    next+=S;tp3++;
+  }
+}
+var mb=document.getElementById("musb");
+function mlab(){mb.innerHTML=(musOn?icOn:icOff)+(musOn?"Música":"Música desligada");}
+function startMusic(){
+  try{
+    if(!ac)setup();
+    ac.resume();
+    if(!timer){next=ac.currentTime+.1;timer=setInterval(sched2,100);}
+    musOn=true;duck();
+    master.gain.setTargetAtTime(LV,ac.currentTime,1.5);
+  }catch(e){musOn=false;}
+  mlab();
+}
+function stopMusic(){
+  musOn=false;master.gain.setTargetAtTime(0,ac.currentTime,.3);
+  setTimeout(function(){if(!musOn&&timer){clearInterval(timer);timer=null;}},2000);
+  mlab();
+}
+mlab();
+mb.addEventListener("click",function(){musOn?stopMusic():startMusic();});
+document.addEventListener("visibilitychange",function(){if(!ac||!musOn)return;document.hidden?ac.suspend():ac.resume();});
+var gate=document.getElementById("gate");
+document.getElementById("open").addEventListener("click",function(){
+  startMusic();gate.classList.add("off");document.body.classList.remove("lock");
+  setTimeout(function(){gate.remove();},1300);
+});
+var lr=document.getElementById("lr"),lv=document.getElementById("lv");
+lr.addEventListener("input",function(){var n=+lr.value;lv.textContent=n<100?n+"%":"Infinito.";});
+lr.addEventListener("change",function(){if(+lr.value>0&&+lr.value<100){lr.value=100;lv.textContent="Infinito.";}});
+document.querySelectorAll(".todo button").forEach(function(b){b.addEventListener("click",function(){b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");});});
+document.getElementById("hb").addEventListener("click",function(){
+  for(var i=0;i<16;i++){var h=document.createElement("span");h.className="fh";h.textContent="♥";
+    h.style.left=(8+Math.random()*84)+"vw";h.style.fontSize=(18+Math.random()*34)+"px";h.style.animationDelay=(Math.random()*.6)+"s";
+    document.body.appendChild(h);setTimeout(function(x){x.remove();}.bind(null,h),3800);}
+});
+var vb=document.getElementById("vb"),vo=document.getElementById("vo"),msg=document.getElementById("msg");
+function vback(){vb.textContent="Ouvir recado";duck();}
+vo.addEventListener("ended",vback);
+vb.addEventListener("click",function(){
+  if(!vo.paused){vo.pause();vo.currentTime=0;vback();return;}
+  msg.style.opacity=1;vb.textContent="Parar";
+  if(ac&&musOn){master.gain.setTargetAtTime(.12,ac.currentTime,.3);}
+  vo.play().catch(function(){vback();});
+});
+/* motivos */
+var R=["Você me faz rir sem esforço.","Você deixa tudo mais leve.","Seu carinho muda o meu dia.","Com você eu me sinto em casa.","Você é linda por dentro e por fora.","Com você até o simples vira especial.","Você me faz querer ser melhor.","Seu abraço resolve tudo.","Você é a minha pessoa favorita.","Porque é você."];
+var ri=-1,rs=document.getElementById("rs");
+document.getElementById("rb").addEventListener("click",function(){
+  var n;do{n=Math.floor(Math.random()*R.length);}while(n===ri);ri=n;
+  rs.style.opacity=0;setTimeout(function(){rs.textContent=R[n];rs.style.opacity=1;},200);
+});
+})();
+</script>
+</body>
+</html>
